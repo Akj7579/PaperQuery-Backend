@@ -1,0 +1,31 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.DS_Store
+
+# Backend
+backend/__pycache__/
+backend/.venv/
+backend/env/
+backend/.env
+backend/.DS_Store
+backend/uploads/
+backend/vectorstore/
+backend/*.db
+backend/*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

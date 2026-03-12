@@ -1,0 +1,16 @@
+services:
+- type: web
+  name: my-rag-backend
+  runtime: python
+  pythonVersion: 3.11
+  buildCommand: pip install -r backend/requirements.txt
+  startCommand: cd backend && uvicorn main:app --host 0.0.0.0 --port $PORT
+  envVars:
+    - key: PYTHON_VERSION
+      value: 3.11
+    - key: PIP_DEFAULT_TIMEOUT
+      value: 600
+    - key: DEBUG
+      value: "False"
+    - key: HOST
+      value: "0.0.0.0"
